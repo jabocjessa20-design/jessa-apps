@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">word search app jessa 2</string>
+    <string name="words_to_find">Words to find:</string>
+    <string name="reset_button">Reset Level</string>
+    <string name="next_button">Next Level</string>
+</resources>

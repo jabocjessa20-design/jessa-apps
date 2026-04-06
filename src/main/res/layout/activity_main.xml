@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/wordListText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Words to find:"
+        android:textSize="18sp"
+        android:layout_marginBottom="10dp"/>
+
+    <GridLayout
+        android:id="@+id/gridLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:rowCount="10"
+        android:columnCount="10"
+        android:orientation="horizontal"
+        android:layout_gravity="center"/>
+
+    <Button
+        android:id="@+id/resetButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reset Level"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/nextButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Next Level"
+        android:layout_marginTop="10dp"
+        android:visibility="gone"/>
+</LinearLayout>
